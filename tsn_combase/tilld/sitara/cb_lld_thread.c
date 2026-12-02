@@ -349,7 +349,7 @@ error:
 int cb_lld_task_join(CB_THREAD_T th, void **retval)
 {
 	while (th->exit == false) {
-		ClockP_usleep(500000);
+		CB_USLEEP(500000);
 		UB_LOG(UBL_INFO,"%s:wait for task (%s) exit\n",
 			   __func__, th->name);
 	}

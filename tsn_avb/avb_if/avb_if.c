@@ -740,7 +740,7 @@ static void *AvbIf_statsLogTaskMain(void *args)
     {
         uint32_t i;
 
-        ClockP_usleep(AVB_IF_STATS_LOG_PERIOD_US);
+        CB_USLEEP(AVB_IF_STATS_LOG_PERIOD_US);
 
         for (i = 0U; i < AvbIf_numTalkers; i++)
         {
